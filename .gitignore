@@ -15,6 +15,7 @@ build/.tmp/
 build/cache/
 build/render.log
 
-# Outputs excluded from repo (A4 exemplars and 2450x3800 poster)
+# Outputs excluded from repo (A4 exemplars, 2450x3800 poster, poster preview)
 out/a4/
 out/ski_trails_poster_2450x3800.pdf
+out/ski_trails_poster_preview.jpg
