@@ -1,0 +1,20 @@
+# Python env / venvs — never in the repo
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+._*
+
+# Build temporaries and caches (regenerate if needed)
+.tmp/
+build/.tmp/
+build/cache/
+build/render.log
+
+# Outputs excluded from repo (A4 exemplars and 2450x3800 poster)
+out/a4/
+out/ski_trails_poster_2450x3800.pdf
